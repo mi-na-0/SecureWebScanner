@@ -30,14 +30,22 @@ This project was tested on both **DVWA (Damn Vulnerable Web Application)** and *
 # 📂 Project Structure
 
 ```text
-Web-Vulnerability-Scanner/
+SecureWebScanner/
 │
 ├── scanner.py
 ├── authentication.py
 ├── crawler.py
 ├── vulnerabilities.py
 ├── requirements.txt
-└── README.md
+├── README.md
+└── images/
+    ├── dvwa-home-1.png
+    ├── dvwa-home-2.png
+    ├── sql-injection.png
+    ├── reflected-xss.png
+    ├── Security headers.png
+    ├── testfire-1.png
+    └── testfire-2.png
 ```
 
 ---
@@ -47,13 +55,13 @@ Web-Vulnerability-Scanner/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/mi-na-0/Web-Vulnerability-Scanner.git
+git clone https://github.com/mi-na-0/SecureWebScanner.git
 ```
 
 Move to the project directory.
 
 ```bash
-cd Web-Vulnerability-Scanner
+cd SecureWebScanner
 ```
 
 Create a virtual environment.
@@ -110,7 +118,7 @@ python scanner.py "http://10.247.65.204/vulnerabilities/xss_r/?name=test#"
 
 ---
 
-## Scan Altoro Mutual (Live Demo Website)
+## Scan Altoro Mutual (TestFire)
 
 ```bash
 python scanner.py http://testfire.net
@@ -124,51 +132,55 @@ python scanner.py http://testfire.net
 python scanner.py https://example.com
 ```
 
-> **Note:** Scan only websites that you own or have permission to test. This scanner was developed for educational and authorized security testing purposes.
+> **Note:** Only scan websites that you own or have permission to test. This tool is developed for educational and authorized security testing purposes.
 
 ---
 
 # 📸 Screenshots
 
-## 🔐 DVWA Login
+## 🏠 DVWA Home Scan (1)
 
-## DVWA Login
-
-*(Paste DVWA Login Screenshot Here)*
+![DVWA Home 1](images/dvwa-home-1.png)
 
 ---
 
-## 🚀 Scanner Running
+## 🏠 DVWA Home Scan (2)
 
-*(Paste Scanner Running Screenshot Here)*
+![DVWA Home 2](images/dvwa-home-2.png)
 
 ---
 
 ## 💉 SQL Injection Detection (DVWA)
 
-*(Paste SQL Injection Screenshot Here)*
+![SQL Injection](images/sql-injection.png)
 
 ---
 
 ## ⚠️ Reflected XSS Detection (DVWA)
 
-*(Paste XSS Screenshot Here)*
+![Reflected XSS](images/reflected-xss.png)
 
 ---
 
-## 🌐 Altoro Mutual (TestFire) Scan
+## 🔒 Missing Security Headers
 
-*(Paste TestFire Output Screenshot Here)*
-
----
-
-## 🔒 Security Headers Detection
-
-*(Paste Security Headers Screenshot Here)*
+![Security Headers](images/Security%20headers.png)
 
 ---
 
-## 📝 Sample Output (DVWA)
+## 🌐 Altoro Mutual (TestFire) Scan - 1
+
+![TestFire 1](images/testfire-1.png)
+
+---
+
+## 🌐 Altoro Mutual (TestFire) Scan - 2
+
+![TestFire 2](images/testfire-2.png)
+
+---
+
+# 📝 Sample Output (DVWA)
 
 ```text
 ========== Security Headers ==========
@@ -191,7 +203,7 @@ python scanner.py https://example.com
 
 ---
 
-## 📝 Sample Output (Altoro Mutual)
+# 📝 Sample Output (Altoro Mutual)
 
 ```text
 ========== Security Headers ==========
